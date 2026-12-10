@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <title>RC Plane Competition 2026 | Certificate Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <div class="eyebrow">AEROMODELLING CLUB · IIT BOMBAY</div>
+      <h1>Your certificate, ready to fly.</h1>
+      <p>Find your name, preview your certificate and download it as a PNG.</p>
+    </header>
+
+    <section class="generator-card" aria-labelledby="find-title">
+      <div class="section-heading">
+        <span class="step">01</span>
+        <div>
+          <h2 id="find-title">Find your name</h2>
+          <p>Start typing the name used during registration.</p>
+        </div>
+      </div>
+
+      <label for="student-search">Student name</label>
+      <div class="search-wrap">
+        <input id="student-search" type="text" autocomplete="off" placeholder="e.g. Saket Sinkar" aria-autocomplete="list" aria-controls="suggestions">
+        <div id="suggestions" class="suggestions" role="listbox" hidden></div>
+      </div>
+      <p id="search-message" class="helper" aria-live="polite">Choose your name from the suggestions.</p>
+
+      <div id="selected-panel" class="selected-panel" hidden>
+        <div class="selected-check">✓</div>
+        <div><span class="selected-label">Selected participant</span><strong id="selected-name"></strong></div>
+        <button id="change-name" class="text-button" type="button">Change</button>
+      </div>
+    </section>
+
+    <section class="preview-card" aria-labelledby="preview-title">
+      <div class="section-heading preview-heading">
+        <span class="step">02</span>
+        <div>
+          <h2 id="preview-title">Certificate preview</h2>
+          <p>Your name will be placed on the original certificate.</p>
+        </div>
+      </div>
+      <div class="canvas-frame">
+        <canvas id="certificate" width="1491" height="1055" aria-label="Certificate preview"></canvas>
+        <div id="empty-overlay" class="empty-overlay">Select your name to see your certificate.</div>
+      </div>
+      <div class="download-row">
+        <div class="file-note"><strong>PNG image</strong><span>Original certificate dimensions · 1491 × 1055 px</span></div>
+        <button id="download-button" type="button" disabled><span>↓</span> Download certificate</button>
+      </div>
+      <p id="download-message" class="download-message" aria-live="polite"></p>
+    </section>
+
+    <footer>
+      <span>RC PLANE COMPETITION 2026</span>
+      <span>Organised by Aeromodelling Club, IIT Bombay</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
